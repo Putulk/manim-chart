@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/gupta/Downloads/manim_chart_project/media/videos/line_chart/1080p60/partial_movie_files/LineChartScene/3977891868_4197434_223132457.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/media/videos/line_chart/1080p60/partial_movie_files/LineChartScene/2852726489_1334898896_1334293970.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/media/videos/line_chart/1080p60/partial_movie_files/LineChartScene/2852726489_696492078_395992356.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/media/videos/line_chart/1080p60/partial_movie_files/LineChartScene/2852726489_2408024828_114165764.mp4'

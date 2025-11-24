@@ -1,0 +1,49 @@
+{
+  "info": {
+    "_postman_id": "b1e1e1e1-1111-2222-3333-444444444444",
+    "name": "Manim Chart API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Render Chart",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "chart",
+              "value": "bar",
+              "type": "text"
+            },
+            {
+              "key": "data",
+              "value": "[1,2,3,4]",
+              "type": "text"
+            },
+            {
+              "key": "labels",
+              "value": "[\"A\",\"B\",\"C\",\"D\"]",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8001/render_chart/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8001",
+          "path": [
+            "render_chart",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+} 

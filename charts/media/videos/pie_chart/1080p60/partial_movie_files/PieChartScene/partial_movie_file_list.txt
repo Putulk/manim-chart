@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/3977891868_1912556060_223132457.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_807188262_2940975836.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_1179649090_1510453556.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_3152910415_3957027603.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_2212480808_3519936793.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_3707715677_1976816509.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_1633496103_1953848058.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_2499313988_2870545275.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/charts/media/videos/pie_chart/1080p60/partial_movie_files/PieChartScene/2852726489_2408024828_2014575322.mp4'

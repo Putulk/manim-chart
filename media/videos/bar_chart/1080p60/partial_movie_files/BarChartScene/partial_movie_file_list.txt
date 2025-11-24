@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/gupta/Downloads/manim_chart_project/media/videos/bar_chart/1080p60/partial_movie_files/BarChartScene/3977891868_4104600362_2195641118.mp4'
+file 'file:/Users/gupta/Downloads/manim_chart_project/media/videos/bar_chart/1080p60/partial_movie_files/BarChartScene/2852726489_2408024828_3087819273.mp4'
